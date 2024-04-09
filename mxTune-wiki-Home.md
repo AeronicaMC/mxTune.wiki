@@ -4,6 +4,6 @@ Meta Overview
 
 Meta Usage
 
-[Technical](https://github.com/Aeronica/mxTune/wiki/Technical)
+[Technical](https://github.com/AeronicaMC/mxTune/wiki/Technical)
 
 Meta Resources
