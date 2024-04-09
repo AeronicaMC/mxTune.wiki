@@ -1,6 +1,6 @@
 # Technical
 [mxTune v2 Sound Font Data Sheet](https://docs.google.com/spreadsheets/d/1td-8TXISplcFWAX6ta0HpwZJhRr5xNXVbvTxySxsyyw/edit?usp=sharing)  
-[mxTune v3 Sound Font Data Sheet](https://tbd.domain.tld)  
+[mxTune v3 Sound Font Data Sheet](https://docs.google.com/spreadsheets/d/1RhVZy8Qc_-l-oZPLKerC55GaPVcr44kbEG59uTgs7jo/edit?usp=sharing)  
 [mxTune Percussion Sets](https://docs.google.com/spreadsheets/d/1oz2_dZwT5oo9C_xKUqLcG1d6j_AQbKrCpKanoEBczmg/edit?usp=sharing)
 
 - Mabinogi: 1200 max per line? 
